@@ -1,0 +1,67 @@
+{
+  "caminhos": 3366,
+  "diretorios": 654,
+  "extensoes": 109,
+  "mediana": 5.0,
+  "maximo": 8,
+  "semestres": 3282,
+  "ponteiros": 1831,
+  "oids": 1778,
+  "bytes_declarados": 1809423093,
+  "excluidos": 193,
+  "equivalentes": 13,
+  "candidatos": 3160,
+  "acima_20_MiB": 4,
+  "escore_ia_quantidade": [
+    [
+      0,
+      0,
+      208
+    ],
+    [
+      0,
+      1,
+      28
+    ],
+    [
+      60,
+      1,
+      1
+    ],
+    [
+      75,
+      0,
+      4
+    ],
+    [
+      75,
+      1,
+      15
+    ],
+    [
+      80,
+      0,
+      6
+    ],
+    [
+      85,
+      0,
+      750
+    ],
+    [
+      90,
+      0,
+      39
+    ],
+    [
+      95,
+      0,
+      42
+    ],
+    [
+      100,
+      0,
+      2067
+    ]
+  ]
+}

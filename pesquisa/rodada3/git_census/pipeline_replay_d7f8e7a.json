@@ -1,0 +1,32 @@
+{
+  "repo2notion_revision": "d7f8e7a65f9bbdd4f181fe9feedf6780658257b9",
+  "score_threshold_active": 80,
+  "stages": {
+    "files_scanned_in_tree": 3366,
+    "after_collectFiles": 3173,
+    "after_removeLfsPaths": 3173,
+    "after_removeGitPaths": 3173,
+    "after_dedupeUnicodeEquivalentPaths": 3160,
+    "removed_by_collectFiles_ignore_rules": 193,
+    "removed_by_removeLfsPaths": 0,
+    "removed_by_removeGitPaths": 0,
+    "removed_by_dedupeUnicode": 13
+  },
+  "recordCandidates": 3160,
+  "deterministic": {
+    "total": 3116,
+    "good_score_ge_threshold": 2904,
+    "bad_score_lt_threshold": 212
+  },
+  "ai_dependent": {
+    "total": 44,
+    "ai_calls_that_would_be_made": 44,
+    "could_reach_threshold_with_max_ai_bonus": 16,
+    "cannot_reach_threshold_even_with_max_ai_bonus": 28
+  },
+  "goodCandidates_bounds": {
+    "lower": 2904,
+    "upper": 2920,
+    "note": "limite inferior = candidatos bons sem IA; limite superior assume que TODA chamada de IA retornaria o bonus maximo"
+  }
+}
